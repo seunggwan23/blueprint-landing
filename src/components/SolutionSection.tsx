@@ -1,4 +1,4 @@
-import React from 'react';
+
 import { Target, PenTool, Activity } from 'lucide-react';
 
 export function SolutionSection() {
